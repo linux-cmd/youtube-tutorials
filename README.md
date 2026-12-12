@@ -6,6 +6,8 @@
 
 Find the video you watched, open its folder, and you'll have the finished code plus a guide to run it.
 
+[![YouTube](https://img.shields.io/badge/YouTube-@linux--CMD-red?logo=youtube)](https://www.youtube.com/@linux-CMD)
+
 [![Check projects](https://github.com/linux-cmd/youtube-tutorials/actions/workflows/check.yml/badge.svg)](https://github.com/linux-cmd/youtube-tutorials/actions/workflows/check.yml)
 ![Projects](https://img.shields.io/badge/projects-1-4ade80)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -16,9 +18,9 @@ Find the video you watched, open its folder, and you'll have the finished code p
 
 ## Find a project
 
-| # | Project | Section | What you build | Stack |
-| --- | --- | --- | --- | --- |
-| 01 | [Real-time chat app](coding/realtime-chat-app) | Coding | A chat server and any number of terminal clients that message each other instantly | Node.js, WebSockets (`ws`) |
+| # | Project | Section | What you build | Stack | Video |
+| --- | --- | --- | --- | --- | --- |
+| 01 | [Real-time chat app](coding/realtime-chat-app) | Coding | A chat server and any number of terminal clients that message each other instantly | Node.js, WebSockets (`ws`) | [▶ Watch](https://www.youtube.com/watch?v=nTZUCbLJgYY) |
 
 New videos are added to the top of their section and to this table.
 
@@ -51,7 +53,7 @@ git sparse-checkout set coding/realtime-chat-app
 
 ## Questions
 
-Stuck on a tutorial? [Open an issue](https://github.com/linux-cmd/youtube-tutorials/issues/new/choose) and say which project and which step. You can also ask in the video's comments.
+Stuck on a tutorial? [Open an issue](https://github.com/linux-cmd/youtube-tutorials/issues/new/choose) and say which project and which step. You can also ask in the video's comments on [YouTube](https://www.youtube.com/@linux-CMD).
 
 ## License
 

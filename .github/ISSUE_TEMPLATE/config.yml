@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Ask in the video comments
+    url: https://www.youtube.com/@linux-CMD
+    about: Quick questions about a video are welcome in its YouTube comments.

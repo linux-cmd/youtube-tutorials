@@ -2,9 +2,9 @@
 
 A chat app that runs in your terminal: one Node.js WebSocket server, and any number of clients that send and receive messages instantly.
 
-▶ **Watch the video:** Build a Real-Time Chat App with WebSockets in 8 Minutes (Node.js) · Episode 01 · *link added when it's published*
+▶ **Watch the video:** [Build a Real-Time Chat App with WebSockets in 8 Minutes (Node.js)](https://www.youtube.com/watch?v=nTZUCbLJgYY) · Episode 01
 
-![Build a real-time chat app in 8 minutes](thumbnail.png)
+[![Build a real-time chat app in 8 minutes](thumbnail.png)](https://www.youtube.com/watch?v=nTZUCbLJgYY)
 
 ## What you'll build
 
