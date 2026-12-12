@@ -1,0 +1,29 @@
+name: Help with a tutorial
+description: Something doesn't work when you follow a video
+labels: [question]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project folder
+      placeholder: coding/realtime-chat-app
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Where in the video (timestamp or chapter)
+      placeholder: "3:31 The client"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Paste the full error message and the command you ran.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Your setup
+      placeholder: "Windows 11, Node 22.11 (node -v)"

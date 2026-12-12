@@ -1,0 +1,24 @@
+name: Check projects
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install and syntax-check every Node project
+        run: |
+          set -e
+          find . -name package.json -not -path '*/node_modules/*' | while read -r pkg; do
+            dir=$(dirname "$pkg")
+            echo "::group::$dir"
+            (cd "$dir" && npm ci --no-audit --no-fund)
+            find "$dir" -name '*.js' -not -path '*/node_modules/*' -print0 | xargs -0 -n1 node --check
+            echo "::endgroup::"
+          done
