@@ -1,8 +1,8 @@
-/* 
-1.) Accept Websocket connections,
-2.) Recieve messages from any client, 
-3.) Broadcast that message to every connected client
-*/
+/*
+ * Open two clients and type in one. Both should see the message, even the sender.
+ * The server does the echo, so the client doesn't print its own message twice.
+ * Check each socket before sending: a client that's closing can't receive it.
+ */
 
 const WebSocket = require("ws");
 const wss = new WebSocket.Server({ port: 8080 });
